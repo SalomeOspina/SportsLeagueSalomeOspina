@@ -1,0 +1,14 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+[Dd]ebug/
+[Rr]elease/
+**/[Pp]ackages/*
+*.nupkg
+.nuget/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
